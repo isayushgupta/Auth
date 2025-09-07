@@ -1,0 +1,386 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "vscode-webview://1peqkdtibmk49s4bh938p51gs2q2vvstmcm7rrrrn4rvjbskcshp",
+  "elements": [
+    {
+      "id": "ClOWiKsP1gu7veR_AnDMC",
+      "type": "rectangle",
+      "x": 165.60000610351562,
+      "y": 421.6000003814697,
+      "width": 177.60000610351562,
+      "height": 128.0000057220459,
+      "angle": 0,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 3
+      },
+      "seed": 711224097,
+      "version": 84,
+      "versionNonce": 1159323873,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "IxTpXDvbbO9-YlIYjh9Jx"
+        },
+        {
+          "id": "8NZtK8tSOAXVMHJ3q9Ng1",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1757152009445,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "IxTpXDvbbO9-YlIYjh9Jx",
+      "type": "text",
+      "x": 171.6640625,
+      "y": 437.6000032424927,
+      "width": 165.47189331054688,
+      "height": 96,
+      "angle": 0,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": null,
+      "seed": 1549820385,
+      "version": 204,
+      "versionNonce": 446290351,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1757152009445,
+      "link": null,
+      "locked": false,
+      "text": "Created client, \nserver & initialised \nthe project, intalled \nall the dependencies,\ncreated server.js",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ClOWiKsP1gu7veR_AnDMC",
+      "originalText": "Created client, server & initialised the project, intalled all the dependencies, created server.js"
+    },
+    {
+      "id": "8NZtK8tSOAXVMHJ3q9Ng1",
+      "type": "arrow",
+      "x": 344.8000183105469,
+      "y": 486.4000015258789,
+      "width": 124.79998779296875,
+      "height": 0.0000152587890625,
+      "angle": 0,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 2
+      },
+      "seed": 570811759,
+      "version": 82,
+      "versionNonce": 1473060033,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1757152009446,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          124.79998779296875,
+          0.0000152587890625
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "ClOWiKsP1gu7veR_AnDMC",
+        "focus": 0.012499797797937697,
+        "gap": 1.600006103515625
+      },
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow"
+    },
+    {
+      "id": "VMUcIriJcnhpI5U3uBlOB",
+      "type": "rectangle",
+      "x": 459.20001220703125,
+      "y": 415.40000915527344,
+      "width": 222.4000244140625,
+      "height": 144.4,
+      "angle": 0,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 3
+      },
+      "seed": 951624847,
+      "version": 166,
+      "versionNonce": 1920120207,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "TwX1DwVYvlEPc7U7QOQKL"
+        },
+        {
+          "id": "H1Cuw8qQgrAQEoiI1RTR-",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1757152098004,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "TwX1DwVYvlEPc7U7QOQKL",
+      "type": "text",
+      "x": 466.6560745239258,
+      "y": 420.40000915527344,
+      "width": 207.48789978027344,
+      "height": 134.4,
+      "angle": 0,
+      "strokeColor": "#c92a2a",
+      "backgroundColor": "#fa5252",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": null,
+      "seed": 1158449775,
+      "version": 204,
+      "versionNonce": 1664374593,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1757152087351,
+      "link": null,
+      "locked": false,
+      "text": "Created a cluster on \nmongodb atlas, connected \nusing mongo db compass, \ncopied connection url, \nconfigured network \nsettings to connect from \nanywhere",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "VMUcIriJcnhpI5U3uBlOB",
+      "originalText": "Created a cluster on mongodb atlas, connected using mongo db compass, copied connection url, configured network settings to connect from anywhere"
+    },
+    {
+      "id": "LylXIlFcT1fcumJnv_TdO",
+      "type": "ellipse",
+      "x": 33.19999694824219,
+      "y": 379.40000000004636,
+      "width": 126,
+      "height": 96,
+      "angle": 0,
+      "strokeColor": "#c92a2a",
+      "backgroundColor": "#fa5252",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1654490287,
+      "version": 27243,
+      "versionNonce": 1282268321,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "ES25HeTwpkib3CrbPtfVm"
+        }
+      ],
+      "updated": 1757152009446,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "ES25HeTwpkib3CrbPtfVm",
+      "type": "text",
+      "x": 58.48029555136078,
+      "y": 408.2588745030921,
+      "width": 75.34394836425781,
+      "height": 38.4,
+      "angle": 0,
+      "strokeColor": "#c92a2a",
+      "backgroundColor": "#fa5252",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": null,
+      "seed": 719484719,
+      "version": 164,
+      "versionNonce": 1600420335,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1757152009446,
+      "link": null,
+      "locked": false,
+      "text": "Start \nFrom here",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "LylXIlFcT1fcumJnv_TdO",
+      "originalText": "Start From here"
+    },
+    {
+      "id": "H1Cuw8qQgrAQEoiI1RTR-",
+      "type": "arrow",
+      "x": 682.6000366210938,
+      "y": 483.2371532012304,
+      "width": 120.8946665694458,
+      "height": 0.7897700061682826,
+      "angle": 0,
+      "strokeColor": "#000000",
+      "backgroundColor": "#fa5252",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 2
+      },
+      "seed": 2087074561,
+      "version": 229,
+      "versionNonce": 1503678351,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1757152120395,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          120.8946665694458,
+          0.7897700061682826
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "VMUcIriJcnhpI5U3uBlOB",
+        "gap": 1,
+        "focus": -0.06924404165943424
+      },
+      "endBinding": {
+        "elementId": "s031W9PJFkHi-2J_IB2Wn",
+        "gap": 9.305284602429175,
+        "focus": 0.114258358726257
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow"
+    },
+    {
+      "id": "s031W9PJFkHi-2J_IB2Wn",
+      "type": "rectangle",
+      "x": 812.7999877929688,
+      "y": 418.6000061035156,
+      "width": 209.60009765625,
+      "height": 149.59999084472656,
+      "angle": 0,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1360652993,
+      "version": 245,
+      "versionNonce": 815659471,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "H1Cuw8qQgrAQEoiI1RTR-",
+          "type": "arrow"
+        },
+        {
+          "type": "text",
+          "id": "207TYUACval2sSfdXrc9Q"
+        }
+      ],
+      "updated": 1757152145250,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "207TYUACval2sSfdXrc9Q",
+      "type": "text",
+      "x": 818.6800842285156,
+      "y": 464.6000015258789,
+      "width": 197.83990478515625,
+      "height": 57.599999999999994,
+      "angle": 0,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "roundness": null,
+      "seed": 1581256385,
+      "version": 77,
+      "versionNonce": 704714383,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1757152178680,
+      "link": null,
+      "locked": false,
+      "text": "create env variables and\n  add mongodb conn uri \nto it.",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "s031W9PJFkHi-2J_IB2Wn",
+      "originalText": "create env variables and   add mongodb conn uri to it."
+    }
+  ],
+  "appState": {
+    "gridSize": null,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

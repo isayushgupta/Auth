@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@types/jsonwebtoken": "^9.0.10",
+    "json": "^11.0.0",
+    "token": "^0.1.0",
+    "web": "^0.0.2"
+  }
+}

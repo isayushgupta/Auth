@@ -2,13 +2,15 @@ import express from "express";
 import cors from "cors"; 
 import  'dotenv/config';
 import cookieParser from "cookie-parser";
+import connectDB from "./config/mongodb.js";
 
 const app = express(); // returns and instance of a server
-
 const port = process.env.PORT || 4000; 
+connectDB();
+
 // if we have portNo in the env variable than it will be used
 
-app.use(express.json()); 
+app.use(express.json());   // using middlewares 
 app.use(cookieParser()); 
 app.use(cors({credentials:true})); 
 
