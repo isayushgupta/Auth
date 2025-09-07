@@ -27,3 +27,7 @@ process.env.variablename = this command is used to call environment variables
 // to create the new user we need to create a controller function and using that controller fxn we creat the api end point
 
 Note : Js is a single threaded language. It uses event loop and task queue to handle aysynchronous operations. Also when a fxn is declared async then it means that this fxn will return a promise. 
+
+request = [header, data, method:get/post]
+get : request to get data from server 
+post : request to upload some data on the server
